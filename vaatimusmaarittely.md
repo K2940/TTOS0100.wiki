@@ -68,7 +68,7 @@ Sidosryhmäkaavio
 
 Asiakkaan matka alkupisteestä loppuun. Katso kuva alapuolelta-
 
-![Asiakaspolku](https://github.com/K2940/TTOS0100/blob/master/asiakaspolku.png)
+![Asiakaspolku](https://github.com/K2940/TTOS0100/blob/master/asiakaspolkumuokattu.png)
 
 
 ## Tuotteen yleisiä vaatimuksia ja rajoituksia (General Requirements and restrictions)
