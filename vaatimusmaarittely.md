@@ -50,7 +50,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 [Karo Saharinen](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)
 
-## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)
+## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)   
 [Karo Saharinen](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)
 [Opiskelija](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)
 [Vertaisopiskelija](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)
