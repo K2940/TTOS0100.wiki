@@ -1,17 +1,13 @@
-# Profiili X
+# SAHKSA
 
-Keksi näitä lisää!
 
-![](http://img2-2.timeinc.net/people/i/2014/news/140915/jeff-bridges-800.jpg)
 
-  * Mr Who
-  * Who on 28 vuotias tradenomi. 
-  * Hän valmistui muutama vuosi sitten JAMKista. Nyt hän on B2B 
-projektimyyjänä KS-Wastemanagement jätepalvelussa. Who harrastaa monipuolisesti liikuntaa.
-Hän asuu Muuramessa rivitalossa yksin kolmen kissan kanssa. Työn takia hän on paljon reissussa eri paikkakunnilla.
-Wholla on kolme Seroki-kissaa (Vamppi, Skepa ja Jarna)
+![](http://cdn.shopify.com/s/files/1/0806/7725/products/Black_Tri_3.jpg?v=1442808152)
 
-  * Arvo: Uskalikot, vaikuttajat
+  * Karo Saharinen
+  * On X Ikäinen ICT Lehtori. 
+  * On antanut tehtäväksi toteuttaa vaatimusmäärittelyn opinnäytetyön arviointityökalulle
+
 
 
 ### Ryhmä/segmentti:
