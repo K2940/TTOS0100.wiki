@@ -69,11 +69,11 @@ Mahdollisimman toimivan ja käyttäjäystävällisen tuotteen kannalta on taatta
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| GENREQ001 | Yksinkertainen visuaalisuus | Kehittäminen | Kuka vastaa | 
-| GENREQ002 | Helppokäyttöisyys | Kehittäminen | Kuka vastaa | 
-| GENREQ003 | Turvallinen ja luotettava | Ylläpito, Kehittäminen | Kuka vastaa | 
-| GENREQ004 | Kirjautuminen Henk.Koht tunnuksilla | Käyttäjäympäristö | Kuka vastaa | 
-| GENREQ005 | Riskien minimoiminen | Kehittäminen | Kuka vastaa | 
+| GENREQ001 | Yksinkertainen visuaalisuus | Kehittäminen | Ohjelmoija - Visualisoija | 
+| GENREQ002 | Helppokäyttöisyys | Kehittäminen | Ohjelmoija | 
+| GENREQ003 | Turvallinen ja luotettava | Ylläpito, Kehittäminen | Ohjelmoija | 
+| GENREQ004 | Kirjautuminen Henk.Koht tunnuksilla | Käyttäjäympäristö | Järjestelmänvalvoja | 
+| GENREQ005 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
 
 
 
