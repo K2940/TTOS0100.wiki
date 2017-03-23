@@ -19,7 +19,7 @@
 
 ## Johdatus
 
-
+Alapuolella on täysimittainen vaatimusmääritelmä toimeksiannolle helppokäyttöisestä ja automatisoidusta opinnäytetyön arviointityökalusta.
 
 
 ### Palvelukuvaus
