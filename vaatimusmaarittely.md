@@ -31,11 +31,11 @@ Ensisijainen päämäärä on luoda helppokäyttöinen ja nopea järjestelmä, j
 
 ### Vaatimusmäärittelytyön tilaaja
 
-Karo Saharinen
+[Karo Saharinen](https://github.com/K2940/TTOS0100/wiki/Karo-Saharinen) 
 
 ### Vaatimusmäärittelyn toimittaja
 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
+Opiskelija K2940
 
 ## Asiakastarina
 
