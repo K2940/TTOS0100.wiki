@@ -39,7 +39,7 @@ Opiskelija K2940
 
 ## Asiakastarina
 
-[Karo Saharinen](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)
+[Karo Saharinen](https://github.com/K2940/TTOS0100/wiki/Karo-Saharinen)
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)  
 [Karo Saharinen](https://github.com/K2940/TTOS0100/wiki/Karo-Saharinen)  
