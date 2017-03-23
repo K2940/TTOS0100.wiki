@@ -173,7 +173,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
-
+![Prototyyppi](https://github.com/K2940/TTOS0100/blob/master/Mockup%20proto.JPG?raw=true)
 [Prototyyppi](https://ninjamock.com/s/DJNDK)
 
 ## Tärkeimmät tunnistetut ominaisuudet (Features)
