@@ -172,15 +172,6 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 | 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
 
 
-# Palvelun/ohjelmiston arkkitehtuuri 
-
-### Yleinen sijoittelunäkymä (Deployment diagram )
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
-
-# Arkkitehtuuriin/teknologiaan liityvät vaatimukset
-
 ### Ylläpito (Maintenance)
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
