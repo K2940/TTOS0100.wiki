@@ -158,8 +158,8 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1 Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-1) | Prioriteetti 1 | |
-| [Ominaisuus 2](https://github.com/K2940/TTOS0100/wiki/Opinn%C3%A4ytety%C3%B6n-arviointi.-Ominaisuus-2) | Prioriteetti 2 | |
+| [Ominaisuus 1. Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-1) | Prioriteetti 1 | |
+| [Ominaisuus 2. Opinnäytetyön arviointi](https://github.com/K2940/TTOS0100/wiki/Opinn%C3%A4ytety%C3%B6n-arviointi.-Ominaisuus-2) | Prioriteetti 2 | |
 
 
 ## Julkaisun suunnitelma
