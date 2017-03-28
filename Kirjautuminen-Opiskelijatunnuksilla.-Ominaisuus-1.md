@@ -28,8 +28,8 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
 
-* Käyttäjä näkee jatkuvasti ruudulla "Lorem Ipsum"-viestin
-* Tervehdysviesti on pääkäyttäjän muokattavissa
+* Käyttäjä pystyy hallinnoimaan omia tietojaan opiskelijatunnuksilla
+* Käyttäjä pystyy kirjautumaan omilla tunnuksillaan palveluun
 
 ### Ominaisuuteen liittävät ei-toiminnalliset vaatimukset
 
