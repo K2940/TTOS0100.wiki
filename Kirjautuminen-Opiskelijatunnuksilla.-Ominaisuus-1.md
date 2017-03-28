@@ -23,7 +23,7 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![Linkki Prototyyppiin](https://ninjamock.com/s/DJNDK)
+[Linkki Prototyyppiin](https://ninjamock.com/s/DJNDK)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
