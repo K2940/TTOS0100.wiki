@@ -4,7 +4,7 @@
 ## Sisällysluettelo
 
 * [Asiakastarina](https://github.com/K2940/TTOS0100/wiki/vaatimusmaarittely#asiakastarina)
-* [Sidosryhmät ja profiilikuvaukset]()
+* [Sidosryhmät ja profiilikuvaukset](https://github.com/K2940/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
 * [Yleinen käyttötapaus]()
