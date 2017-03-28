@@ -158,8 +158,8 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/K2940/TTOS0100/wiki/Ominaisuus-1) | | |
-| [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
+| [Ominaisuus 1](https://github.com/K2940/TTOS0100/wiki/Ominaisuus-1) | Prioriteetti 1 | |
+| [Ominaisuus 2](https://github.com/K2940/TTOS0100/wiki/Ominaisuus-2) | Prioriteetti 1 | |
 
 
 ## Julkaisun suunnitelma
