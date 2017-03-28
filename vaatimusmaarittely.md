@@ -103,11 +103,11 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 | REQ003 | Selvät käyttö ja navigointi opastus| Toiminnallinen (Functional) | 
 | REQ004 | Etäavun mahdollinen saaminen | Toiminnallinen (Functional) | 
 | REQ005 | Tiedostomuotojen seulonta, sallittuja vain rajatut tiedostomuodot | Toiminnallinen (Functional) |  
-| REQ001 | Rajoitetut roolit. Käyttö mahdollista vain asianomaisille | Toiminnallinen (Functional) | 
-| REQ002 | Arviointi vain arvioijien toimesta | Toiminnallinen (Functional) | 
-| REQ003 | Opinnäytetyön lähetys vain opiskelijatunnukselle | Toiminnallinen (Functional) |  
-| REQ004 | Muu sisältö rajoitettua muille kuin oikealle henkilölle | Toiminnallinen (Functional) |  
-| REQ005 | Järjestelmänvalvojan saatavuus | Toiminnallinen (Functional) | 
+| REQ006 | Rajoitetut roolit. Käyttö mahdollista vain asianomaisille | Toiminnallinen (Functional) | 
+| REQ007 | Arviointi vain arvioijien toimesta | Toiminnallinen (Functional) | 
+| REQ008 | Opinnäytetyön lähetys vain opiskelijatunnukselle | Toiminnallinen (Functional) |  
+| REQ009 | Muu sisältö rajoitettua muille kuin oikealle henkilölle | Toiminnallinen (Functional) |  
+| REQ0010 | Järjestelmänvalvojan saatavuus | Toiminnallinen (Functional) | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
