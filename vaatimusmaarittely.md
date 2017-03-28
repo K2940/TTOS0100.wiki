@@ -158,7 +158,7 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 
 | Ominaisuus | Prioriteetti | Muuta |
 | :-: | :-: | :-: |
-| [Ominaisuus 1](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-1) | Prioriteetti 1 | |
+| [Ominaisuus 1 Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-1) | Prioriteetti 1 | |
 | [Ominaisuus 2](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-2) | Prioriteetti 2 | |
 
 
