@@ -1,12 +1,11 @@
-# Ominaisuus XXXXXXX
+# Ominaisuus Opiskelijatunnukset
 
-* Ominaisuuden vastuuhenkilö: Marko Polo
-* Status (Ehdotus/Hyväksytty/Hylätty)
+* Ominaisuuden vastuuhenkilö: Osku Ohjelmoija
+* Status (Ehdotus)
 
 ### Kuvaus
 
-Sed non nisi id ligula interdum mattis. Fusce vel ullamcorper nunc. Nulla pharetra dui ut enim semper semper. Aenean ut leo tortor. Fusce felis nibh, malesuada vitae nibh at, rhoncus feugiat leo. Nam vehicula vitae ligula vitae condimentum. Ut maximus metus nec lorem ultrices elementum.
-
+Työkalun käyttö tulisi olla mahdollista opinnäytetyötä lähettävälle opiskelijalle tämän opiskelijatunnuksilla.
 
 ### Tärkeimmät ominaisuusten liittyvät käyttötapaukset (Use Cases)
 
@@ -18,13 +17,13 @@ Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
-* _Käyttäjänä haluan, että lorem ipsum on näkyvillä koko käytön ajan, koska se tuo minulle turvallisen olon_
-* _Ylläpitäjänä haluan, että tervehdysviesti on vaihdettavissa, koska se virkistää työntekoa!_
+* _Opiskelijana minulla tulisi olla mahdollisuus kirjautua ja lähettää opinnäytetyöni palveluun käyttäen opiskelijatunnustani_
+* _Opiskelijana minulla tulisi olla mahdollisuus muokata ja tarvittaessa poistaa minua koskevia tietoja ja asioita palvelusta halutessani._
 #3
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
-![](https://openclipart.org/image/300px/svg_to_png/178764/1370010418.png&disposition=attachment)
+![Linkki Prototyyppiin](https://ninjamock.com/s/DJNDK)
 
 
 ### Ominaisuuteen liittyvät toiminnalliset vaatimukset
