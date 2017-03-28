@@ -96,7 +96,7 @@ qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non
 incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
 quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
+| Id | Vaatimuksen kuvaus | kategoria | 
 |:-:|:-:|:-:|:-:|
 | REQ001 | Palvelu vaatii sisäänkirjauksen | Toiminnallinen (Functional) | 
 | REQ002 | Palvelun sisältö on Hlö. Koht. | Toiminnallinen (Functional) |  
