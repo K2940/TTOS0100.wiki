@@ -122,7 +122,7 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 ### Suorituskyky? (Performance)
 
-| Id | Vaatimuksen kuvaus | kategoria | 
+| Id | Vaatimuksen kuvaus | kategoria | | 
 |:-:|:-:|:-:|:-:|
 | REQ00x | Palvelun täytyy toimia nopeasti | Suorituskyky |  
 | REQ00x | Palvelu ei saa kaatua suuren käyttöpaineen alla | Suorituskyky | 
