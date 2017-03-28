@@ -182,12 +182,6 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
-### Yleinen tietokantakuvaus (Database ER-diagram)
-
-ER-kaavio
-
-![](https://openclipart.org/image/800px/svg_to_png/17266/berteh-flow-diagram-symbols.png&disposition=attachment)
-
 
 # Testauksen vaatimukset (Testing requirements)
 
