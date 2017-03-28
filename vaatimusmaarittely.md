@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [[Asiakastarina]](https://github.com/K2940/TTOS0100/wiki/vaatimusmaarittely)
+* [Asiakastarina](https://github.com/K2940/TTOS0100/wiki/vaatimusmaarittely)
 * [Sidosryhmät ja profiilikuvaukset]()
 * [Sidosryhmäkuva]()
 * [Asiakaspolku]()
