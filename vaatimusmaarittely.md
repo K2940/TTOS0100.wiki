@@ -73,8 +73,11 @@ Mahdollisimman toimivan ja käyttäjäystävällisen tuotteen kannalta on taatta
 | GENREQ002 | Helppokäyttöisyys | Kehittäminen | Ohjelmoija | 
 | GENREQ003 | Turvallinen ja luotettava | Ylläpito, Kehittäminen | Ohjelmoija | 
 | GENREQ004 | Kirjautuminen Henk.Koht tunnuksilla | Käyttäjäympäristö | Järjestelmänvalvoja | 
-| GENREQ005 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
-
+| GENREQ006 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
+| GENREQ007 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
+| GENREQ008 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
+| GENREQ009 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
+| GENREQ0010 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
@@ -95,11 +98,16 @@ quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid 
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ001 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ002 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ003 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ004 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
-| REQ005 | Vaatimus? | Mikä osa-alue | Kuka vastaa | 
+| REQ001 | Palvelu vaatii sisäänkirjauksen | Toiminnallinen (Functional) | 
+| REQ002 | Palvelun sisältö on Hlö. Koht. | Toiminnallinen (Functional) |  
+| REQ003 | Selvät käyttö ja navigointi opastus| Toiminnallinen (Functional) | 
+| REQ004 | Etäavun mahdollinen saaminen | Toiminnallinen (Functional) | 
+| REQ005 | Tiedostomuotojen seulonta, sallittuja vain rajatut tiedostomuodot | Toiminnallinen (Functional) |  
+| REQ001 | Rajoitetut roolit. Käyttö mahdollista vain asianomaisille | Toiminnallinen (Functional) | 
+| REQ002 | Arviointi vain arvioijien toimesta | Toiminnallinen (Functional) | 
+| REQ003 | Opinnäytetyön lähetys vain opiskelijatunnukselle | Toiminnallinen (Functional) |  
+| REQ004 | Muu sisältö rajoitettua muille kuin oikealle henkilölle | Toiminnallinen (Functional) |  
+| REQ005 | Järjestelmänvalvojan saatavuus | Toiminnallinen (Functional) | 
 
 
 ## Palveluun liittyvät ei-toiminnalliset vaatimukset (Non Functional Requirements)
