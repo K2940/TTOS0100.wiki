@@ -4,10 +4,10 @@ Opiskelijalla on pääsy palveluun omilla opiskelijatunnuksillaan.
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![](https://github.com/K2940/TTOS0100/blob/master/Sis%C3%A4%C3%A4nkirjaus%20Use%20Case.PNG)
 
 
-###Laatija	Waltteri Venäläinen.
+##Laatija	Waltteri Venäläinen.
 
   * 29.3.2017 / 1.0.
   * Kirjautuminen.
