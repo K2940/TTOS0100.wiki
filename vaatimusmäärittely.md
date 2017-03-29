@@ -3,7 +3,7 @@
 
 ## Sisällysluettelo
 
-* [Asiakastarina](https://github.com/K2940/TTOS0100/wiki/vaatimusmaarittely#asiakastarina)
+* [Asiakastarina](https://github.com/K2940/TTOS0100/wiki/Vaatimusmaarittely#asiakastarina)
 * [Sidosryhmät ja profiilikuvaukset](https://github.com/K2940/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4t-stakeholders-ja-profiilikuvaukset-profile-descriptions)
 * [Sidosryhmäkuva](https://github.com/K2940/TTOS0100/wiki/vaatimusmaarittely#sidosryhm%C3%A4kuva-stakeholder-map)
 * [Asiakaspolku](https://github.com/K2940/TTOS0100/wiki/vaatimusmaarittely#asiakaspolku-customer-journey)
