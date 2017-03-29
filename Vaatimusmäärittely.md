@@ -177,7 +177,7 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Yllläpito | Kuka vastaa | 
+| REQ00x | Vaatimus? | Ylläpito | Kuka vastaa | 
 | REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 | REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
@@ -203,13 +203,6 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
   * Riski -> Testaustarve
   * Vaatimus -> Testaustarve
 
-
-
-### Dokumentit, standardit ja lähteet
-
-qui dolorem ipsum quia dolor sit amet, consectetur, adipisci velit, sed quia non numquam eius modi tempora 
-incidunt ut labore et dolore magnam aliquam quaerat voluptatem. Ut enim ad minima veniam, 
-quis nostrum exercitationem ullam corporis suscipit laboriosam, nisi ut aliquid ex ea commodi consequatur?
 
 
 *Lähteet*
