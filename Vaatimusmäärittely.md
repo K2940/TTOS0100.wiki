@@ -82,6 +82,7 @@ Mahdollisimman toimivan ja käyttäjäystävällisen tuotteen kannalta on taatta
 
 ## Yleiset käyttötapaukset (General Use Cases)
 
+[Käyttötapaus 1]()
 
 ![General Use Cases](https://github.com/K2940/TTOS0100/blob/master/Use%20Case.PNG)
 
