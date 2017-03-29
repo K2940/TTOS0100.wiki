@@ -1,4 +1,4 @@
-# Vaatimusmäärittely
+# vaatimusmäärittely
 
 
 ## Sisällysluettelo
