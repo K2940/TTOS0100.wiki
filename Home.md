@@ -14,7 +14,7 @@ Tämä on harjoitustyön etusivu
 
 * K2940
 * Versionumero X.Y.Z
-* [Linkki vaatimusmäärittelyyn](vaatimusmaarittely)
+* [Linkki vaatimusmäärittelyyn](https://github.com/K2940/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 
 
 
