@@ -1,25 +1,22 @@
 ## KÄYTTÖTAPAUKSEN NIMI esim. Asiakastietojen muutos
 
-Yleiskuvaus	Kuvataan lyhyesti mikä on käyttötapauksen tarkoitus/ tehtävä. 
-Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
+Yleiskuvaus	Varsinaisen opiskelijan lähetettyä ja opinnäytetyönsä hyväksytettyään, ohjaava opettaja antaa arviointa ko. opinnäytetyöstä
 
 ## Kuva
 
 ![Arviointi](https://github.com/K2940/TTOS0100/blob/master/Usecase%20Arviointi.JPG)
 
-Alkuperäinen lähde: wikipedia.org
+###Laatija	Waltteri Venäläinen.
 
-###Laatija	Kirjataan laatijan nimi.
-
-  * Päiväys / Versio	Kirjataan laatimispäivä ja versio.
-  * Prosessi	Kuvataan mihin prosessiin käyttötapaus kuuluu.
-  * Esim. Asiakastietojen käsittelyprosessi.
+  * Päiväys / Versio	30.3.2017. v.1.0
+  * Prosessi	Opinnäytetyön arviointi.
+  * Opiskelijan opinnäytetyön arviointi ohjaavan opettajan toimesta.
 	
-### Käyttäjäroolit	Kuvataan käyttötapauksen käyttäjäroolit	Roolin oikeudet
+### Käyttäjäroolit	
 
-  * rooli 1	esim. käsittelijä	Luku- ja kirjoitusoikeudet
-  * rooli 2	esim. toinen järjestelmä	Luku- ja kirjoitusoikeudet
-  * rooli 3	esim. pääkäyttäjä	Kaikki oikeudet
+  * rooli 1	Ohjaava opettaja. Lukuoikeus ja arvioinnin tekeminen
+  * rooli 2	Vertaisopiskelija. Oman näkemyksensä antaminen, Lukuoikeus.
+  * rooli 3	Varsinainen opiskelija. Oikeus nähdä oman opinnäytetyönsä prosessivaihe.
 
 ### Esitiedot/ehdot	
 
