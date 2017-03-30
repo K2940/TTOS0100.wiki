@@ -1,6 +1,5 @@
 # Olli opiskelija
 
-Keksi näitä lisää!
 
 ![](https://github.com/K2940/TTOS0100/blob/master/give-leo-an-oscar.jpg)
 
