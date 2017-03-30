@@ -79,7 +79,7 @@ Mahdollisimman toimivan ja käyttäjäystävällisen tuotteen kannalta on taatta
 ## Yleiset käyttötapaukset (General Use Cases)
 
 [Käyttötapaus 1. Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1)  
-[Käyttötapaus 2. Arviointi](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+[Käyttötapaus 2. Arviointi](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
 ![General Use Cases](https://github.com/K2940/TTOS0100/blob/master/Use%20Case.PNG)
 
