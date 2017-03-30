@@ -1,4 +1,4 @@
-# Ville Vertaisopiskelija
+# Oskari Opettaja
 
 
 ![](https://github.com/K2940/TTOS0100/blob/master/Oskari%20opettaja.jpg)
