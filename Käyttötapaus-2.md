@@ -5,7 +5,7 @@ Esim. Käyttäjä lisää, muuttaa tai poistaa tietoja
 
 ## Kuva
 
-![](https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/Edit_an_article.svg/261px-Edit_an_article.svg.png)
+![Arviointi](https://github.com/K2940/TTOS0100/blob/master/Usecase%20Arviointi.JPG)
 
 Alkuperäinen lähde: wikipedia.org
 
