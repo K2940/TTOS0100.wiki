@@ -46,7 +46,7 @@ Opiskelija K2940
 [Olli Opiskelija](https://github.com/K2940/TTOS0100/wiki/Opiskelija)  
 [Ville Vertaisopiskelija](https://github.com/K2940/TTOS0100/wiki/Ville-Vertaisopiskelija)  
 [Oskari Opettaja](https://github.com/K2940/TTOS0100/wiki/Oskari-Opettaja)  
-[Koulutusvastaava](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)  
+[Teppo Tulppa](https://github.com/K2940/TTOS0100/wiki/Teppu-Tulppa)  
 [Ohjaava opettaja 2](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)
 
 ## Sidosryhmäkuva (Stakeholder map)
