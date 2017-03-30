@@ -12,14 +12,12 @@ Työkalun käyttö tulisi olla mahdollista opinnäytetyötä lähettävälle opi
 Täitä käyttötapauksia voidaan tarvittaessa käyttää hyväksyntätesteinä tai pohjana niille.
 
 * [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1)
-* [Use Case 2](https://github.com/JAMK-IT/TT0S0100-software-desing-and-testing/blob/master/pohja-kayttotapauskuvaus.md)
 
 
 ### Mahdolliset käyttäjätarinat (User Storys)
 
 * _Opiskelijana minulla tulisi olla mahdollisuus kirjautua ja lähettää opinnäytetyöni palveluun käyttäen opiskelijatunnustani_
 * _Opiskelijana minulla tulisi olla mahdollisuus muokata ja tarvittaessa poistaa minua koskevia tietoja ja asioita palvelusta halutessani._
-#3
 
 ### Ominaisuuteen liittyvät käyttöliittymänäkymät tai mockup
 
