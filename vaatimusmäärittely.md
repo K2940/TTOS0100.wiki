@@ -47,7 +47,7 @@ Opiskelija K2940
 [Ville Vertaisopiskelija](https://github.com/K2940/TTOS0100/wiki/Ville-Vertaisopiskelija)  
 [Oskari Opettaja](https://github.com/K2940/TTOS0100/wiki/Oskari-Opettaja)  
 [Teppo Tulppa](https://github.com/K2940/TTOS0100/wiki/Teppu-Tulppa)  
-[Ohjaava opettaja 2](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)
+[Gordon Freeman](https://github.com/K2940/TTOS0100/wiki/Gordon-Freeman)
 
 ## Sidosryhmäkuva (Stakeholder map)
 
