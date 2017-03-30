@@ -28,16 +28,11 @@ Opiskelijalla on pääsy palveluun omilla opiskelijatunnuksillaan.
 
   * 1	Opiskelijalla on täysi käyttöoikeus omassa profiilissaan.
   * 2	Järjestelmä varmentaa opiskelijan todellisuuden.
-  * 3	
-  * 4	Esim. Järjestelmä tallentaa hyväksytyt osoitetiedot kantaan ja ilmoittaa käyttäjälle tietojen tallennuksen onnistumisesta.
-  * 5	
 
 # Poikkeukset
  
    * P1	
     Epäonnistunut sisäänkirjaus
-
-  * P2	
 	
 # Lopputulos	
 
