@@ -13,7 +13,7 @@ Tämä on harjoitustyön etusivu
 ### Tiedot
 
 * K2940
-* Versionumero X.Y.Z
+* Versionumero 1.0
 * [Linkki vaatimusmäärittelyyn](https://github.com/K2940/TTOS0100/wiki/Vaatimusm%C3%A4%C3%A4rittely)
 
 
