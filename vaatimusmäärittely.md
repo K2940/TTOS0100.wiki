@@ -43,8 +43,8 @@ Opiskelija K2940
 
 ## Sidosryhmät (Stakeholders) ja profiilikuvaukset (Profile descriptions)  
 [Karo Saharinen](https://github.com/K2940/TTOS0100/wiki/Karo-Saharinen)  
-[Opiskelija](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)  
-[Vertaisopiskelija](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)  
+[Olli Opiskelija](https://github.com/K2940/TTOS0100/wiki/Opiskelija)  
+[Ville Vertaisopiskelija](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)  
 [Ohjaava opettaja](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)  
 [Koulutusvastaava](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)  
 [Ohjaava opettaja 2](https://github.com/K2940/TTOS0100/wiki/Asiakasprofiili)
