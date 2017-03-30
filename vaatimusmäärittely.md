@@ -137,15 +137,6 @@ Mahdollisimman toimivan ja käyttäjäystävällisen tuotteen kannalta on taatta
 | REQ02x | Suojattu yhteys, Kuten SSL, SSH, RSA | Tietoturva |  | 
 | REQ03x | Kirjautuminen vain oikeutetuilta (Opiskelijatunnuksen haltijat) | Tietoturva |  | 
 
-### Käytettävyys
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 ## Palvelu MockUp-prototyyppi
@@ -163,26 +154,6 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 | [Ominaisuus 2. Opinnäytetyön arviointi](https://github.com/K2940/TTOS0100/wiki/Opinn%C3%A4ytety%C3%B6n-arviointi.-Ominaisuus-2) | Prioriteetti 1 | |
 | [Ominaisuus 3. Opinnäytetyön arviointi](https://github.com/K2940/TTOS0100/wiki/Ominaisuus-3.-Omien-tietojen-tarkastelu) | Prioriteetti 2 | |
 
-
-## Julkaisun suunnitelma
-
-| Aika + Ominaisuuus | Kuvaus | Vastuu | Prioriteetti |
-|:-:|:-:|:-:|:-:|
-| 1.1.201x [Ominaisuus 1](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 1.4.201x [Ominaisuus 2](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 15.4.201x [Ominaisuus 3](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-| 5.5.201x [Ominaisuus 4](https://github.com/JAMK-IT/TTOS0100-Ohjelmistosuunnittelu-ja-testaus/blob/master/pohja-ominaisuuskuvaus.md) | | |
-
-
-### Ylläpito (Maintenance)
-
-| Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
-|:-:|:-:|:-:|:-:|
-| REQ00x | Vaatimus? | Ylläpito | Kuka vastaa | 
-| REQ00x | Vaatimus? | Tekninen | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
-| REQ00x | Vaatimus? | Käytettävyys | Kuka vastaa | 
 
 
 # Testauksen vaatimukset (Testing requirements)
