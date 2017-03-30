@@ -73,11 +73,7 @@ Mahdollisimman toimivan ja käyttäjäystävällisen tuotteen kannalta on taatta
 | GENREQ002 | Helppokäyttöisyys | Kehittäminen | Ohjelmoija | 
 | GENREQ003 | Turvallinen ja luotettava | Ylläpito, Kehittäminen | Ohjelmoija | 
 | GENREQ004 | Kirjautuminen Henk.Koht tunnuksilla | Käyttäjäympäristö | Järjestelmänvalvoja | 
-| GENREQ006 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
-| GENREQ007 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
-| GENREQ008 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
-| GENREQ009 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
-| GENREQ0010 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
+| GENREQ005 | Riskien minimoiminen | Kehittäminen | Ohjelmoija | 
 
 
 ## Yleiset käyttötapaukset (General Use Cases)
