@@ -20,9 +20,9 @@ Yleiskuvaus	Varsinaisen opiskelijan lähetettyä ja opinnäytetyönsä hyväksyt
 
 ### Esitiedot/ehdot	
 
-  * Kuvataan käyttötapauksen esiehdot, kuten esim. mitä järjestelmä tietää, mitä tietoja järjestelmä tarvitsee, mitä pitää olla tehtynä, mitä käyttötapaus olettaa, missä tilassa järjestelmä on, jotta käyttötapaus voidaan suorittaa. 	
-  * Esim. Käsittelijä on kirjautunut järjestelmään omilla tunnuksillaan. Käsittelijä on syöttänyt asiakasnumeron järjestelmään. Järjestelmä on hakenut asiakkaan tiedot asiakastietokannasta ja avannut ne käsittelijälle.
-
+  * Tässä vaiheessa opinnäytetyötään tehneen opiskelijan opinnäytetyö on ladattu palveluun ja odottaa ensimmäistä arvioita. 	
+  * Arvion suorittava opettaja on kirjautuneena omilla tunnuksillaan ja noutaa arvioitavan opinnäytetyön järjestelmästä. 
+  * Arvioinnin suoritettuaan vertaisopiskelijalla on mahdollisuus käydä hakemassa varsinaisen opiskelijan 
 ### Käyttötapauksen kuvaus
 
   * 1	Esim. Käsittelijä syöttää ja tallentaa asiakkaan uudet osoitetiedot järjestelmään.
