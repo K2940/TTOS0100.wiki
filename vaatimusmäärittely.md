@@ -83,6 +83,9 @@ Mahdollisimman toimivan ja käyttäjäystävällisen tuotteen kannalta on taatta
 
 ![General Use Cases](https://github.com/K2940/TTOS0100/blob/master/Use%20Case.PNG)
 
+## Touchpoint
+![Touchpoint kaavio](https://github.com/K2940/TTOS0100/blob/master/touchpoint.JPG)
+
 
 ## Palveluun liittyvät toiminnalliset vaatimukset (Functional Requirements)
 
