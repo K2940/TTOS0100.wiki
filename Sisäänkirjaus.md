@@ -1,8 +1,8 @@
 ### Testitapaus ID  : TCID1234
 
-  * Testitapauksen suunnittelija: NarsuMan
+  * Testitapauksen suunnittelija: Waltteri Venäläinen
   * Testitapauksen hyväksyjä: Tarhytti
-  * Luontipvm : 26.06.2015
+  * Luontipvm : 31.3.2017
 
 ### Päivityshistoria
 
@@ -13,27 +13,25 @@
 
 ### Testin kuvaus
 
-esim 1: Tarkista että kirjautumiseen kuluva aika ei ylitä 3 sekunnin rajaa alle palvelun ollessa kuormitettu alle 80 % 
+Sisäänkirjautuminen luonnistuu ilman ylimääräisiä ongelmia, kuten palvelinvirheitä. 
 
-esim 2: Testataan kosteushälytyksen toiminta
+Asiakkaan käyttäjätiedot latautuvat oletetusti
 
 ### Testin tavoite
 
-esim 1: Tarkistetaan, että palvelun kuormitusaste ei vaikuta liiaksi kirjautumiseen käytettävään aikaan. Kirjatuminen testataan palvelun ollessa eri kuormitusasteilla. Mittaus tehdään käyttäjärajapinnasta.
+Tarkoituksena on saada sisäänkirjautuminen toimimaan moitteettomasti
 
-esim2: Tarkistetaan, että järjestelmään voidaa asettaa hälytysraja kosteudelle ja että ko hälytysrajan ylittyessä hälytys lähetetään ennalta määriteltyyn numeroon.
+Tarkastus siitä, onnistuuko käyttäjä kirjautumaan sisään palveluun ja lataamaan omat tietonsa saataville
 
 ### Linkit
 
   * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
-  * Käyttötapaus: [UC12345]()
-  * Ominaisuus: [XXXXX]()
+  * Käyttötapaus: [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1)
+  * Ominaisuus: [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-1)
 
 ### Alkutilanne (Pre-state): 
 
-esim 1: Palvelu saavutettavissa, Kuormitusgeneraattori asennettu, kirjautumistunnus luotu, ajanmittaus mahdollista
-
-esim 2: Palvelu saavutettavissa, puhelinumero asetettu kosteushälytykseen
+Tarkasteltava palvelu on käytettävissä ja sen käyttäjäkohtaiset ominaisuudet toimivat halutulla tavalla
 
 ### Testiaskeleet (Test Steps)
 
@@ -50,9 +48,8 @@ esim 2:
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Aseta kosteuden hälytysraja 50%:iin | Hälytysraja muuttuu näytöllä |
-| 2. Nosta kosteus yli 50%:in | Järjestelmä lähettää hälytyksen käyttäjälle |
-| 3. Laske kosteus alle 50%:in | Järjesteläm lähettää hälytyksen peruutuksen |
+| 1. Sisäänkirjautuminen tunnuksilla | Asiakas pääsee kirjautumaan tunnuksillaan |
+
 
 
 ### Huomioitava testin aikana
