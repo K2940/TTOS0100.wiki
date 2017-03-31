@@ -10,24 +10,21 @@
 
 ### Testin kuvaus
 
-Sisäänkirjautuminen luonnistuu ilman ylimääräisiä ongelmia, kuten palvelinvirheitä. 
+Asiakkaan yhteys katkaistaan halutessa uloskirjautumalla. 
 
-Asiakkaan käyttäjätiedot latautuvat oletetusti
+Yhteys ei jää päälle taustalle.
 
 ### Testin tavoite
 
-Tarkoituksena on saada sisäänkirjautuminen toimimaan moitteettomasti
-
-Tarkastus siitä, onnistuuko käyttäjä kirjautumaan sisään palveluun ja lataamaan omat tietonsa saataville
+Tarkoituksena on saada ominaisuus toimimaan, jolla asiakas pystyy tahtoessaan katkaisemaan yhteyden.
 
 ### Linkit
   
-  * Käyttötapaus: [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1)
-  * Ominaisuus: [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-1)
+----
 
 ### Alkutilanne (Pre-state): 
 
-Tarkasteltava palvelu on käytettävissä ja sen käyttäjäkohtaiset ominaisuudet toimivat halutulla tavalla
+Asiakas on kirjautuneena palveluun ja on lopettamassa istuntuaan.
 
 ### Testiaskeleet (Test Steps)
 
@@ -35,7 +32,7 @@ Tarkasteltava palvelu on käytettävissä ja sen käyttäjäkohtaiset ominaisuud
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Sisäänkirjautuminen tunnuksilla | Asiakas pääsee kirjautumaan tunnuksillaan |
+| 1. Uloskirjautuminen | Asiakas pystyi onnistuneesti katkaisemaan yhteyden seuraavaa sisäänkirjautumiskertaa varten. |
 
 
 
@@ -46,11 +43,11 @@ Tarkasteltava palvelu on käytettävissä ja sen käyttäjäkohtaiset ominaisuud
 ### Testin lopputilanne (End-State)
 
 
- - Jokainen kirjaantuminen onnistui
+ - Asiakas ei ole enää kirjautuneena palveluun.
 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjautuminen onnistui ja asiakas on sisällä järjestelmässä
+PASS Yhteys ja asiakkaan istunto on katkaistu.
 
-FAIL Asiakas saa virheilmoituksen palvelun kaatumisesta ja/aikakatkaisusta.
+FAIL Järjestelmä ei eliminoi yhteyttä palvelimen ja asiakkaan välillä.
