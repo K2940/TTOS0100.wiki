@@ -1,4 +1,4 @@
-### Testitapaus ID  : Testi1
+### Testitapaus ID  : Testi4
 
   * Testitapauksen suunnittelija: Waltteri Venäläinen
   * Testitapauksen hyväksyjä: Tarhytti
@@ -26,7 +26,7 @@ Tarkoituksena on mahdollistaa opiskelijan, vertaisopiskelijan kuin arvioivien op
 
 ### Alkutilanne (Pre-state): 
 
-Tarkasteltava palvelu on käytettävissä ja sen käyttäjäkohtaiset ominaisuudet toimivat halutulla tavalla
+Asiakas on kirjautuneena palveluun ja hänellä on mahdollisuus nähdä siellä olevat ja häntä koskevat tiedostot.
 
 ### Testiaskeleet (Test Steps)
 
@@ -34,22 +34,22 @@ Tarkasteltava palvelu on käytettävissä ja sen käyttäjäkohtaiset ominaisuud
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
-| 1. Sisäänkirjautuminen tunnuksilla | Asiakas pääsee kirjautumaan tunnuksillaan |
+| 1. Palveluun kirjautuminen | Näkymä ja tarkastelumahdollisuus palvelun tiedostoihin |
 
 
 
 ### Huomioitava testin aikana
 
- * Asiakas pääsee kirjautumaan sisään ilman ylimääräisiä ongelmia
+ * Järjestelmä sallii tietojen tarkastelun
 
 ### Testin lopputilanne (End-State)
 
 
- - Jokainen kirjaantuminen onnistui
+ - Tiedostoja on mahdollista tarkastella ja silmäillä
 
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-PASS Kirjautuminen onnistui ja asiakas on sisällä järjestelmässä
+PASS Asiakas on nähnyt tarvitsemansa tiedostot
 
-FAIL Asiakas saa virheilmoituksen palvelun kaatumisesta ja/aikakatkaisusta.
+FAIL Asiakas ei pysty tarkastelemaan tiedostoja
