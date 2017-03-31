@@ -10,20 +10,19 @@
 
 ### Testin kuvaus
 
-Sisäänkirjautuminen luonnistuu ilman ylimääräisiä ongelmia, kuten palvelinvirheitä. 
+Palveluun lisättyjä tietoja pystyy tarkastelemaan. 
 
-Asiakkaan käyttäjätiedot latautuvat oletetusti
+Palvelussa olevat tiedostot ovat saatavilla asianomaisille
 
 ### Testin tavoite
 
-Tarkoituksena on saada sisäänkirjautuminen toimimaan moitteettomasti
+Tarkoituksena on mahdollistaa opiskelijan, vertaisopiskelijan kuin arvioivien opettajien tarkastella palvelussa olevia tiedostoja 
 
-Tarkastus siitä, onnistuuko käyttäjä kirjautumaan sisään palveluun ja lataamaan omat tietonsa saataville
 
 ### Linkit
   
-  * Käyttötapaus: [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1)
-  * Ominaisuus: [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-1)
+  * Käyttötapaus: [Arvioiminen](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-2)
+  * Ominaisuus: [Tietojen tarkastelu](https://github.com/K2940/TTOS0100/wiki/Ominaisuus-3.-Omien-tietojen-tarkastelu)
 
 ### Alkutilanne (Pre-state): 
 
