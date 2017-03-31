@@ -162,7 +162,7 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 
 | Id | Vaatimuksen kuvaus | kategoria | Vastuullinen |
 |:-:|:-:|:-:|:-:|
-| REQ00x | (https://github.com/K2940/TTOS0100/wiki/Sis%C3%A4%C3%A4nkirjaus) | Testattavuus | Kuka vastaa | 
+| REQ00x | [Sisäänkirjaus](https://github.com/K2940/TTOS0100/wiki/Sis%C3%A4%C3%A4nkirjaus) | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
 | REQ00x | Vaatimus? | Testattavuus | Kuka vastaa | 
