@@ -166,7 +166,7 @@ Alapuolella löydät palvelusta kaavaillun prototyypin mahdollisesta toteutustav
 | Testi2 | [Uloskirjaus](https://github.com/K2940/TTOS0100/wiki/Uloskirjaus) | Testattavuus |  | 
 | Testi3 | [Tietojen lisäys](https://github.com/K2940/TTOS0100/wiki/Tiedostojen-lis%C3%A4ys) | Testattavuus |  | 
 | Testi4 | [Tietojen tarkastelu](https://github.com/K2940/TTOS0100/wiki/Tietojen-tarkastelu) | Testattavuus |  | 
-| Testi5 | Vaatimus? | Testattavuus |  | 
+| Testi5 | [Helppokäyttöisyys](https://github.com/K2940/TTOS0100/wiki/Helppok%C3%A4ytt%C3%B6isyys) | Testattavuus |  | 
 
 
 
