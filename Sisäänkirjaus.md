@@ -1,4 +1,4 @@
-### Testitapaus ID  : TCID1234
+### Testitapaus ID  : Testi1
 
   * Testitapauksen suunnittelija: Waltteri Venäläinen
   * Testitapauksen hyväksyjä: Tarhytti
