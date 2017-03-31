@@ -82,7 +82,8 @@ Mahdollisimman toimivan ja käyttäjäystävällisen tuotteen kannalta on taatta
 [Käyttötapaus 2. Arviointi](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-2)
 
 ![General Use Cases](https://github.com/K2940/TTOS0100/blob/master/Use%20Case.PNG)  
-![General Use Case lopullinen](https://github.com/K2940/TTOS0100/blob/master/Use%20Case%20lopullinen.PNG)
+![General Use Case lopullinen](https://github.com/K2940/TTOS0100/blob/master/Use%20Case%20lopullinen.PNG)  
+![General Use Case Joku](https://github.com/K2940/TTOS0100/blob/master/Use%20Cases.JPG)
 
 ## Touchpoint
 ![Touchpoint kaavio](https://github.com/K2940/TTOS0100/blob/master/touchpoint.JPG)
