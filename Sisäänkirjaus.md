@@ -31,16 +31,7 @@ Tarkasteltava palvelu on käytettävissä ja sen käyttäjäkohtaiset ominaisuud
 
 ### Testiaskeleet (Test Steps)
 
-esim 1:
-Toista seuraavat testiaskeleet palvelun kuormitusasteilla 30%, 50% ja 80%
-
-| Testiaskel | Odotettu tulos |
-| ---------- | -------------- |
-| 1. Aseta palvelun kuormitus | Kuormitus muuttuu asetetuksi |
-| 2. Mittaa kirjaantumiseen kuluva aika | |
-| 3. Kirjaudu ulos palvelusta | Palvelusta uloskirjautuminen onnistuu |
-
-esim 2:
+1.  
 
 | Testiaskel | Odotettu tulos |
 | ---------- | -------------- |
@@ -50,28 +41,16 @@ esim 2:
 
 ### Huomioitava testin aikana
 
-esim
- * *Huomioi:* esim. Kirjautumisen aikana näyttö ei välky
- * *Huomioi:* esim. Tervetuloviesti ilmestyy välittömästi (alle 1s)
+ * Asiakas pääsee kirjautumaan sisään ilman ylimääräisiä ongelmia
 
 ### Testin lopputilanne (End-State)
 
-esim 1:
+
  - Jokainen kirjaantuminen onnistui
 
-esim 2:
- - Järjestelmässä ei ole päällä kosteushälytystä
 
 ### Testin "tuomio"/tulos (Pass/Fail Criteria):
 
-esim 1:
+PASS Kirjautuminen onnistui ja asiakas on sisällä järjestelmässä
 
-PASS Kirjaantumiseen kului aikaa =< 3 sekuntia
-
-FAIL Kirjaantumiseen kului aikaa  > 3 sekuntia
-
-esim 2:
-
-PASS: hälytysrajan pystyi asettamaan ja hälytys lähetettiin määriteltyyn numeroon rajan ylittyessä
-
-FAIL: hälytystä ei lähetetty
+FAIL Asiakas saa virheilmoituksen palvelun kaatumisesta ja/aikakatkaisusta.
