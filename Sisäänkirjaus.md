@@ -21,8 +21,7 @@ Tarkoituksena on saada sisäänkirjautuminen toimimaan moitteettomasti
 Tarkastus siitä, onnistuuko käyttäjä kirjautumaan sisään palveluun ja lataamaan omat tietonsa saataville
 
 ### Linkit
-
-  * Vaatimus: [REQID10202]() Asiakkaan kirjautumispyyntö palveluun saa kestää normaalisti korkeintaan (3) sekuntia   
+  
   * Käyttötapaus: [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/K%C3%A4ytt%C3%B6tapaus-1)
   * Ominaisuus: [Kirjautuminen](https://github.com/K2940/TTOS0100/wiki/Kirjautuminen-Opiskelijatunnuksilla.-Ominaisuus-1)
 
